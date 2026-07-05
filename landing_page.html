@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxJot - Vos notes vocales, transcrites localement</title>
+    <style>
+        :root {
+            --primary: #FF7E67;
+            --bg: #0D0E12;
+            --card-bg: #161820;
+            --text: #E5E7EB;
+            --text-secondary: #9CA3AF;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(255, 126, 103, 0.2);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: #FFFFFF;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin: 10px 0 30px 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            border: 1px solid #232632;
+        }
+        h2 {
+            margin-top: 0;
+            color: #FFFFFF;
+            font-size: 1.5rem;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            border-top: 1px solid #232632;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VoxJot</h1>
+        <p class="tagline">Enregistrez et transcrivez vos notes vocales instantanément, en toute confidentialité.</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- App Info / Marketing Section -->
+        <div class="card" id="about">
+            <h2>À propos de l'application</h2>
+            <p>VoxJot est une application utilitaire iOS conçue pour simplifier la prise de notes au quotidien. Enregistrez simplement votre voix, et l'application se charge de la retranscrire localement en texte. Organisez vos notes par catégories, attribuez-leur des émojis et recherchez-les en un clin d'œil.</p>
+        </div>
+
+        <!-- Support Section -->
+        <div class="card" id="support">
+            <h2>Support & Assistance</h2>
+            <p>Vous rencontrez un problème avec l'application ou vous avez des suggestions d'amélioration ? Notre équipe est à votre écoute.</p>
+            <p>Contactez le support technique par email : <a href="mailto:ahrstudio@gmail.com">ahrstudio@gmail.com</a></p>
+        </div>
+
+        <!-- GDPR Privacy Policy Section -->
+        <div class="card" id="privacy">
+            <h2>Politique de Confidentialité (RGPD)</h2>
+            <p>La protection de votre vie privée est notre priorité absolue. En utilisant VoxJot, vous acceptez les termes suivants :</p>
+            <ul>
+                <li><strong>Traitement local :</strong> L'application fonctionne entièrement hors ligne. Tout le traitement audio et la reconnaissance vocale sont effectués directement sur votre appareil iOS.</li>
+                <li><strong>Pas de serveurs externes :</strong> Vos enregistrements sonores et leurs transcriptions textuelles ne sont jamais envoyés, stockés ou analysés sur des serveurs externes.</li>
+                <li><strong>Collecte de données :</strong> Nous ne collectons, ne suivons, n'échangeons et ne vendons aucune de vos données personnelles ou d'utilisation.</li>
+                <li><strong>Responsable du traitement :</strong> Pour toute question relative à la protection de vos données ou pour exercer vos droits d'accès et de suppression, vous pouvez contacter l'éditeur de l'application à l'adresse : <a href="mailto:ahrstudio@gmail.com">ahrstudio@gmail.com</a>.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AHRStudio. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
